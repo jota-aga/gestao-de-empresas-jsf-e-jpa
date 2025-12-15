@@ -1,0 +1,4 @@
+javax.validation.constraints.NotNull.message = must be informed
+org.hibernate.validator.constraints.NotEmpty.message = must be informed
+org.hibernate.validator.constraints.br.CNPJ.message = not valid
+org.hibernate.validator.constraints.Mod11Check.message = the read verificated digit is not present
